@@ -1,9 +1,10 @@
-import HeroImage from '@/components/HeroImage';
-import { accentClass, Status } from '@/components/Status';
-import { TechStack } from '@/components/TechStack';
 import GitHub from '@/components/GitHub';
 import HarvardX from '@/components/HarvardX';
+import HeroImage from '@/components/HeroImage';
 import LinkedIn from '@/components/LinkedIn';
+import Pdf from '@/components/Pdf';
+import { accentClass, Status } from '@/components/Status';
+import { TechStack } from '@/components/TechStack';
 
 const Home = ({ cv }) => {
     return (
@@ -23,15 +24,15 @@ const Home = ({ cv }) => {
 
                             <h2 className="text-gray-700 text-lg mb-6">{cv.brief}</h2>
 
-                            <ul className="flex flex-row gap-4 justify-self-center">
-                                {[LinkedIn, GitHub, HarvardX].map((o, index) => (
+                            <ul className="flex flex-row gap-4 justify-self-center items-center">
+                                {[LinkedIn, GitHub, HarvardX, Pdf].map((o, index) => (
                                     <li key={index} className="shrink-0 my-auto">
                                         {o({ cv })}
                                     </li>
                                 ))}
 
                                 <li className="pl-12 max-sm:pl-4">
-                                    <Status status={cv.status} cls={accentClass}/>
+                                    <Status status={cv.status} cls={accentClass} />
                                 </li>
                             </ul>
                         </div>
@@ -40,13 +41,8 @@ const Home = ({ cv }) => {
                             <HeroImage />
                         </a>
                     </div>
-                    <div className="flex flex-row text-lg font-medium my-14 max-lg:flex-col">
-                        <div
-                            className={[
-                                'my-auto whitespace-pre text-gray-900 pr-4 mr-2 text-center',
-                                'max-sm:pr-0 max-sm:mx-auto max-lg:mb-5',
-                            ].join(' ')}
-                        >
+                    <div className="flex flex-row gap-4 text-lg font-medium my-14 max-sm:flex-col">
+                        <div className="my-auto whitespace-pre text-gray-900 max-sm:text-center">
                             Tech Stack
                         </div>
                         <div className="flex justify-center align-middle">

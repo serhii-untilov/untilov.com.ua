@@ -9,7 +9,7 @@ export default function GitHub({ cv }) {
                     <Tooltip message="Github">
                         <svg
                             viewBox="0 0 24 24"
-                            className="w-9 h-full my-auto hover:fill-blue-500 hover:scale-105 transition-all"
+                            className="w-9 h-full my-auto fill-gray-900 hover:fill-blue-500 hover:scale-105 transition-all"
                         >
                             <g>
                                 <path fill="none" d="M0 0h24v24H0z" />

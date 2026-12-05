@@ -10,8 +10,8 @@ const About = ({ cv }) => {
             {cv && (
                 <div
                     className={[
-                        'flex flex-row justify-between h-full gap-16 max-md:flex-col',
-                        'mx-4 max-md:justify-center max-md:gap-8',
+                        'flex flex-row justify-between h-full gap-16 md:items-start',
+                        'max-md:flex-col mx-4 max-md:justify-center max-md:gap-8',
                     ].join(' ')}
                 >
                     <div className="basis-1/2 max-md:basis-full max-md:sr-only">

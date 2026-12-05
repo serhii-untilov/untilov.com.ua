@@ -27,7 +27,9 @@ export function CoursesItem({ course }) {
                                 : 'text-sm text-center'
                         }
                     >
-                        {course.start} - {course.finish}
+                        {course.finish
+                            ? `${course.start} - ${course.finish}`
+                            : course.start}
                     </div>
                 </div>
                 <CertificateImage image={course?.certificateImage} />

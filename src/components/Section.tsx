@@ -14,7 +14,8 @@ const Section = (props: SectionProps) => {
             className={[
                 'w-full min-h-fit',
                 index % 2 === 0 ? 'bg-gray-50' : 'bg-white',
-                !index ? 'h-screen max-lg:h-fit max-lg:pt-14' : 'h-fit pt-14',
+                index < 2 ? 'h-screen max-lg:h-fit' : 'h-fit',
+                !index ? 'max-lg:pt-14' : 'pt-14',
             ].join(' ')}
         >
             <div className="w-full h-full max-w-5xl py-8 sm:p-2 md:p-12 mx-auto">{page}</div>

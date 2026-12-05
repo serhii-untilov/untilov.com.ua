@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout(props: PropsWithChildren) {
     return (
-        <html lang="en" className="scroll-smooth focus:scroll-auto max-md:scroll-auto">
+        <html lang="en" className="scroll-smooth focus:scroll-auto">
             <head>
                 <link rel="icon" href="/favicon.svg" sizes="any" />
                 <meta name="freelancehunt" content="19070ee94ecf3d4" />

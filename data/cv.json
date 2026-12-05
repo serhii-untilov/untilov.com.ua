@@ -24,7 +24,7 @@
         "link": "https://untilov.com.ua"
     },
     "job": "Full-stack Web Developer",
-    "brief": "Hi, I'm Serhii Untilov. A Full-stack Web Developer based in Irpin, Ukraine.",
+    "brief": "Hi, I'm Serhii Untilov. A Senior Full-stack Web Developer based in Irpin, Ukraine.",
     "socialMedia": {
         "linkedin": "https://www.linkedin.com/in/serhiiuntilov",
         "github": "https://github.com/serhii-untilov",
@@ -32,37 +32,39 @@
         "harvardx": "https://courses.edx.org/certificates/631ec2cdcc6145aabcc6d5674762f51c"
     },
     "techStack": [
-        "HTML 5",
-        "CSS 3",
         "Tailwind CSS",
         "Material UI",
-        "JavaScript",
         "TypeScript",
         "React",
         "Next.js",
+        "Vue.js.png",
         "NestJS",
         "TypeORM",
         "SQL",
         "Postgres",
+        "MongoDB.png",
+        "gRPC.png",
         "Docker",
         "Python",
+        "FastAPI.png",
         "Linux"
     ],
     "about": {
         "title": "Full-stack Web Developer",
         "description": [
-            "My name is Serhii, and I'm a Full-stack Web Developer based in Irpin, Ukraine.",
-            "A maverick developer who went on to build a successful competing product.",
-            "My mission is to create and develop fully functional web applications.",
-            "Currently, my primary tech stack includes React and Nest.js, combined with TypeScript, TypeORM, PostgreSQL, and Docker.",
-            "I have experience developing web applications in product-oriented and project-oriented companies, that provide B2C and B2B solutions for small and medium businesses.",
-            "Lately, I have focused on full-stack web development and end-to-end software deployment."
+            "My name is Serhii Untilov.",
+            "Results-driven Senior Full-Stack Web Developer and Team Lead with 15+ years of software engineering experience, specializing in complex B2B, and enterprise ERP.",
+            "Has a successful track record of developing scalable web applications based on microservices architecture, leveraging Spec-Driven Development (OpenSpec), Test Driven Development (TDD) and agentic tools to accelerate high-quality production delivery.",
+            "My mission is to create and develop fully functional web applications."
         ]
     },
     "projects": [
         {
             "title": "Payroll SMB",
-            "description": ["Web application that features a responsive UI design, auto-generated REST API, event-driven document processing, and Server-Sent Events (SSE) enabling the client to receive automatic updates from the server."],
+            "description": [
+                "Designed and built a full-stack SaaS payroll solution featuring multi-tenant architecture, role-based access control (RBAC) with JWT, and an auto-generated REST API.",
+                "Implemented event-driven document processing with Server-Sent Events (SSE) to push real-time status updates from server to client."
+            ],
             "status": {
                 "description": ["In progress", "Preview available"],
                 "link": "https://payroll.untilov.com.ua"
@@ -85,7 +87,7 @@
                 "Turborepo",
                 "Docker"
             ],
-            "sourceUrl": "https://github.com/serhii-untilov/Payroll",
+            "sourceUrl": "https://github.com/serhii-untilov/Payroll-SMB",
             "demoUrl": "https://payroll.untilov.com.ua",
             "demoType": "Preview"
         },
@@ -170,14 +172,42 @@
         {
             "title": "Full-stack Web Developer",
             "image": "/images/developer.svg",
+            "company": "MHP",
+            "place": "Kyiv",
+            "start": "apr 2025",
+            "finish": "present",
+            "description": "Corporate Electronic Data Interchange (EDI) and Content Management Systems (CMS)",
+            "responsibilities": [
+                "develop corporate EDI and CMS to streamline enterprise data workflows",
+                "implemented a Specification-Driven Development (SDD) workflow using OpenSpec — agents (OpenCode, Codex) operate in an isolated environment that provides controlled access to resources and data",
+                "convert business requirements into technical specifications before code generation",
+                "drive full-stack feature implementation"
+            ],
+            "techStack": [
+                "TypeScript",
+                "NestJS",
+                "MongoDB.png",
+                "Postgres",
+                "gRPC.png",
+                "Python",
+                "FastAPI.png",
+                "JavaScript",
+                "Vue.js.png",
+                "Docker"
+            ]
+        },
+        {
+            "title": "Full-stack Web Developer, Team lead",
+            "image": "/images/team-leader.svg",
             "company": "FoxTeam Digital",
             "place": "Kyiv",
             "start": "nov 2024",
-            "finish": "present",
-            "description": "Accounting system for retail businesses",
+            "finish": "mar 2025",
+            "description": "Corporate accounting platform for multi-location retail businesses",
             "responsibilities": [
-                "analysis of requirements, product design",
-                "programming, team management"
+                "led the architecture and full-stack development of the platform",
+                "managed engineering workflows, conducted regular code reviews, and mentored developers to ensure high code quality and timely releases",
+                "translated complex financial and retail business requirements into scalable technical designs"
             ],
             "techStack": [
                 "JavaScript",
@@ -195,12 +225,12 @@
             "company": "Alliance Solution",
             "place": "Kyiv",
             "start": "jun 2021",
-            "finish": "oct 2024",
-            "description": "Payroll, and WorkForce MS projects for Educational organizations of Kyiv City State Administration",
+            "finish": "nov 2024",
+            "description": "Payroll and HRMIS for educational institutions in Kyiv",
             "responsibilities": [
-                "analysis of customer requirements",
-                "product design, project management",
-                "programming, team management"
+                "managed the development of Payroll and HRMIS systems",
+                "led a team of developers through the entire software development lifecycle (SDLC)",
+                "oversaw system design, task estimation, and core programming"
             ],
             "techStack": [
                 "JavaScript",
@@ -219,11 +249,11 @@
             "place": "Kyiv",
             "start": "feb 2019",
             "finish": "apr 2021",
-            "description": "Payroll project for the National Agency of Ukraine on Civil Service",
+            "description": "Centralized Payroll system for the National Agency of Ukraine on Civil Service",
             "responsibilities": [
-                "analysis of customer requirements",
-                "product design, project management",
-                "holding on presentations"
+                "managed the end-to-end delivery and development of the system",
+                "acted as the primary bridge between government stakeholders and engineering teams",
+                "defined requirements, managed timelines, and ensured regulatory compliance"
             ],
             "techStack": [
                 "Confluence",
@@ -242,9 +272,9 @@
             "place": "Kyiv",
             "start": "aug 2018",
             "finish": "feb 2019",
-            "description": "Core bank system development team",
+            "description": "High-reliability core banking system applications",
             "responsibilities": [
-                "applications development and maintenance"
+                "maintained, debugged, and optimized core banking system applications written in C"
             ],
             "techStack": [
                 "C",
@@ -259,11 +289,11 @@
             "place": "Kyiv",
             "start": "dec 2008",
             "finish": "dec 2017",
-            "description": "Payroll, HR-MS, and WorkForce MS projects within the IS-Pro ERP system",
+            "description": "Payroll, HR-MS, and Workforce Management modules within the IS-Pro ERP system",
             "responsibilities": [
-                "programming, team management",
-                "code reviewing",
-                "holding on presentations"
+                "led the design and engineering of Payroll, HR-MS, and Workforce Management modules",
+                "directed a development team over a 9-year tenure",
+                "scaled a software product used by thousands of organizations nationwide"
             ],
             "techStack": [
                 "C++",
@@ -287,12 +317,20 @@
         ],
         "courses": [
             {
-                "profile": "CS50: Web Programming",
+                "profile": "CS50's Web Programming with Python and JavaScript",
                 "place": "HarvardX, an online learning initiative of Harvard University",
                 "start": "oct 2023",
                 "finish": "dec 2023",
                 "certificateImage": "/files/CertificateHarvardX.png",
                 "certificateUrl": "https://courses.edx.org/certificates/631ec2cdcc6145aabcc6d5674762f51c"
+            },
+            {
+                "profile": "FastAPI Test Driven Development",
+                "place": "Udemy certificate of completion",
+                "start": "Oct 2026",
+                "finish": "",
+                "certificateImage": "",
+                "certificateUrl": "https://www.udemy.com/certificate/UC-63016778-253d-4fae-928e-d9501f1ccc8e/"
             },
             {
                 "profile": "Python programming language",

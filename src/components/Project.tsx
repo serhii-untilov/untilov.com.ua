@@ -31,11 +31,11 @@ export function Project({ project, index }: Props) {
                         {project?.status && <Status status={project.status} /> }
                     </div>
 
-                    <p className="text-gray-800 py-2">{project.description.map((element: any, index: number) => {
-                        return (
-                            <div key={index}>{element}</div>
-                        )
-                    })}</p>
+                    <div className="text-gray-800 py-2">
+                        {project.description.map((element: any, index: number) => {
+                            return <div key={index}>{element}</div>;
+                        })}
+                    </div>
                     <div className="flex justify-center">
                         <TechStack techStack={project.techStack} />
                     </div>

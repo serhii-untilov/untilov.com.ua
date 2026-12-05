@@ -9,7 +9,7 @@ export default function HarvardX({ cv }) {
                     <Tooltip message="HarvardX">
                         <svg
                             viewBox="0 0 552.88 310.72"
-                            className="w-12 h-full my-auto hover:fill-blue-500 hover:scale-105 transition-all"
+                            className="w-12 h-full my-auto fill-gray-900 hover:fill-blue-500 hover:scale-105 transition-all"
                         >
                             <g>
                                 <polygon points="353.43,50.96 364.08,0 51.3,0 0,245.01 261.52,245.01 247.12,310.72 497.63,310.72 552.88,50.96 " />
