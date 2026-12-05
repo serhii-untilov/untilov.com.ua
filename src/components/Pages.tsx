@@ -1,11 +1,11 @@
-import About from '../pages/About';
-import Contact from '../pages/Contact';
-import Education from '../pages/Education';
-import Experience from '../pages/Experience';
-import Home from '../pages/Home';
-import Projects from '../pages/Projects';
+import About from '../sections/About';
+import Contact from '../sections/Contact';
+import Education from '../sections/Education';
+import Experience from '../sections/Experience';
+import Home from '../sections/Home';
+import Projects from '../sections/Projects';
 import Section from './Section';
-import Skills from '../pages/Skills';
+import Skills from '../sections/Skills';
 
 const pagesMap: { [key: string]: ({ cv }) => JSX.Element } = {
     home: Home,
