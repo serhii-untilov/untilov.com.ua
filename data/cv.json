@@ -318,34 +318,36 @@
         "courses": [
             {
                 "profile": "Web Programming with Python and JavaScript",
-                "place": "HarvardX, an online learning initiative of Harvard University",
-                "start": "oct 2023",
-                "finish": "dec 2023",
-                "certificateImage": "/files/CertificateHarvardX.png",
+                "place": "Verified Certificate – HarvardX",
+                "start": "",
+                "finish": "Dec 2023",
+                "certificateImage": "/files/HarvardX.png",
                 "certificateUrl": "https://courses.edx.org/certificates/631ec2cdcc6145aabcc6d5674762f51c"
             },
             {
-                "profile": "FastAPI Test Driven Development",
-                "place": "Udemy certificate of completion",
-                "start": "Oct 2026",
-                "finish": "",
-                "certificateImage": "",
-                "certificateUrl": "https://www.udemy.com/certificate/UC-63016778-253d-4fae-928e-d9501f1ccc8e/"
-            },
-            {
+                "skip": "true",
                 "profile": "Python programming language",
-                "place": "Prometheus.org.ua, Kyiv (Ukraine)",
-                "start": "Jan 2015",
+                "place": "prometheus.org.ua",
+                "start": "",
                 "finish": "Mar 2015",
                 "certificateImage": "",
                 "certificateUrl": ""
             },
             {
+                "skip": "true",
                 "profile": "Java programming language",
-                "place": "Prog.kiev.ua, Kyiv (Ukraine)",
-                "start": "Sep 2016",
+                "place": "prog.kiev.ua",
+                "start": "",
                 "finish": "Jan 2017",
                 "certificateUrl": ""
+            },
+            {
+                "profile": "FastAPI Test Driven Development",
+                "place": "Certificate of Completion – Udemy",
+                "start": "",
+                "finish": "Oct 2026",
+                "certificateImage": "/files/Udemy.png",
+                "certificateUrl": "https://www.udemy.com/certificate/UC-63016778-253d-4fae-928e-d9501f1ccc8e/"
             }
         ]
     },

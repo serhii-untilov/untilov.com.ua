@@ -16,7 +16,7 @@ const Education = ({ cv }) => {
                         Courses
                     </PageTitle>
                     <div className="flex flex-row flex-wrap justify-center gap-8">
-                        {cv.education?.courses?.map((element: any, index: number) => {
+                        {cv.education?.courses?.filter(o => o.skip !== "true").map((element: any, index: number) => {
                             return <CoursesItem key={index} course={element} />;
                         })}
                     </div>
