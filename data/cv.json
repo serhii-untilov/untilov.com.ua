@@ -176,7 +176,7 @@
             "place": "Kyiv",
             "start": "apr 2025",
             "finish": "present",
-            "description": "Corporate Electronic Data Interchange (EDI) and Content Management Systems (CMS)",
+            "description": "Corporate Electronic Data Interchange (EDI) and Content Management System (CMS)",
             "responsibilities": [
                 "develop corporate EDI and CMS to streamline enterprise data workflows",
                 "implemented a Specification-Driven Development (SDD) workflow using OpenSpec — agents (OpenCode, Codex) operate in an isolated environment that provides controlled access to resources and data",
