@@ -177,11 +177,18 @@
             "start": "apr 2025",
             "finish": "present",
             "description": "Corporate Electronic Data Interchange (EDI) and Content Management System (CMS)",
+            "description.bak": "• Enterprise Architecture & Workflow Automation",
             "responsibilities": [
                 "develop corporate EDI and CMS to streamline enterprise data workflows",
                 "implemented a Specification-Driven Development (SDD) workflow using OpenSpec — agents (OpenCode, Codex) operate in an isolated environment that provides controlled access to resources and data",
                 "convert business requirements into technical specifications before code generation",
                 "drive full-stack feature implementation"
+            ],
+            "responsibilities.bak": [
+                "Records & Correspondence Management (RCM / DMS): Engineer full-stack modules for automated registration, routing, and approval of Incoming Correspondence (INC), Outgoing Correspondence (OUT), and Executive Directives/Orders (DIR/ORD)",
+                "Billing & Invoicing Pipelines (BIL / BSS): Build automated billing workflows, and financial data exchange across internal services and external partners",
+                "Specification-Driven Development (SDD): Implemented an AI-assisted SDD workflow using OpenSpec, running coding agents (OpenCode, Codex) in isolated, sandboxed environments with controlled access to system resources and data",
+                "End-to-End Feature Delivery: Translate complex business requirements into structured technical specifications prior to code generation, driving reliable, full-stack feature implementation from database schema to frontend UI"
             ],
             "techStack": [
                 "TypeScript",
@@ -191,6 +198,7 @@
                 "gRPC.png",
                 "Python",
                 "FastAPI.png",
+                "Apache Airflow.png",
                 "JavaScript",
                 "Vue.js.png"
 
