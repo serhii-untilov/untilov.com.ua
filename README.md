@@ -18,7 +18,7 @@ In the next chapters, you'll learn how to deploy project on Vercel.
 ## Quick Start
 
 ``` bash
-curl -s https://raw.githubusercontent.com/serhii-untilov/untilov.com.ua/master/scripts/download-and-run | bash
+curl -s https://raw.githubusercontent.com/serhii-untilov/untilov.com.ua/master/scripts/download-and-run.sh | bash
 ```
 
 ## Project

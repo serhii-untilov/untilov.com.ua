@@ -1,6 +1,3 @@
-import Image from 'next/image';
-import { ReactNode } from 'react';
-import Tooltip from './ui/Tooltip';
 import TechStackImage from './TechStackImage';
 
 export function TechStack({ techStack }) {
