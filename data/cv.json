@@ -39,10 +39,10 @@
         "Next.js",
         "Vue.js.png",
         "NestJS",
-        "TypeORM",
-        "SQL",
         "Postgres",
         "MongoDB.png",
+        "SQL Server",
+        "Oracle.svg",
         "gRPC.png",
         "Docker",
         "Python",
@@ -161,7 +161,7 @@
                 "ElectronJS",
                 "SQL",
                 "Postgres",
-                "MS SQL Server"
+                "SQL Server"
             ],
             "sourceUrl": "https://github.com/serhii-untilov/multi-export",
             "demoUrl": "https://drive.untilov.com.ua/d/f917eb60c8b24bd5b567/",
@@ -269,7 +269,7 @@
                 "JavaScript",
                 "ElectronJS",
                 "SQL",
-                "MS SQL Server",
+                "SQL Server",
                 "Python"
             ]
         },
@@ -307,7 +307,7 @@
                 "C++",
                 "SQL",
                 "Oracle DBMS",
-                "MS SQL Server"
+                "SQL Server"
             ]
         }
     ],

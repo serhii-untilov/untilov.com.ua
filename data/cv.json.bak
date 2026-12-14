@@ -146,7 +146,7 @@
                 "ElectronJS",
                 "SQL",
                 "Postgres",
-                "MS SQL Server"
+                "SQL Server"
             ],
             "sourceUrl": "https://github.com/serhii-untilov/multi-export",
             "demoUrl": "https://mega.nz/file/MAd2TbSY#9b8iX5oEKbYM7fXEQbUFE7uKynBcFktwkqFl78wno5o",
@@ -197,7 +197,7 @@
                 "JavaScript",
                 "ElectronJS",
                 "SQL",
-                "MS SQL Server",
+                "SQL Server",
                 "Python"
             ]
         },
@@ -235,7 +235,7 @@
                 "C++",
                 "SQL",
                 "Oracle DBMS",
-                "MS SQL Server"
+                "SQL Server"
             ]
         }
     ],
